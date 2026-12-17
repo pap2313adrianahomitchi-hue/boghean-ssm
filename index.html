@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><title>SSM – Pregătire pentru examen</title>
+<meta name="claude:search" content="Site de învățare pentru examenul la Securitatea și Sănătatea în Muncă (SSM) din Republica Moldova. Are 15 teme cu idei-cheie, mod de recitire cu răspunsurile ascunse, teste pe temă și simulare aleatorie. Seamănă cu o aplicație de fișe de studiu.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#1c2430;--mu:#5b6675;--ac:#c2410c;--ac2:#fff1e8;--bd:#dde1e7;--ok:#15803d;--no:#b91c1c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14181e;--card:#1d232c;--tx:#e8ecf1;--mu:#9aa5b4;--ac:#fb923c;--ac2:#2b2119;--bd:#2f3743;--ok:#4ade80;--no:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14181e;--card:#1d232c;--tx:#e8ecf1;--mu:#9aa5b4;--ac:#fb923c;--ac2:#2b2119;--bd:#2f3743;--ok:#4ade80;--no:#f87171;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:14px 18px;border-bottom:1px solid var(--bd);background:var(--card);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{font-size:18px;margin:0;flex:1}.bar{height:8px;background:var(--bd);border-radius:9px;width:160px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0}
+.wrap{display:flex;max-width:1100px;margin:0 auto;gap:18px;padding:16px}
+nav{width:290px;flex:none}nav button{display:flex;gap:8px;width:100%;text-align:left;background:none;border:1px solid transparent;color:var(--tx);padding:8px 10px;border-radius:8px;cursor:pointer;font:inherit;font-size:14px}
+nav button:hover{background:var(--card)}nav button.on{background:var(--ac2);border-color:var(--ac);color:var(--ac)}nav b{min-width:22px}
+main{flex:1;min-width:0}.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:12px}
+h2{margin:0 0 4px;font-size:22px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.tabs button,.btn{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:7px 14px;border-radius:20px;cursor:pointer;font:inherit;font-size:14px}
+.tabs button.on,.btn.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.pt b{color:var(--ac);display:block;font-size:14px}.pt p{margin:2px 0 0}.hide p{filter:blur(7px);cursor:pointer;user-select:none}
+.note{font-size:13px;color:var(--mu);border-left:3px solid var(--ac);padding-left:10px;margin-top:10px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx);cursor:pointer;font:inherit}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}.opt.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 15%,transparent)}
+.ex{font-size:14px;color:var(--mu);margin-top:6px}.sel{display:none;width:100%;padding:8px;font:inherit}
+@media(max-width:760px){.wrap{display:block}nav{display:none}.sel{display:block;margin-bottom:10px}}
+</style></head><body>
+<header><h1>📘 SSM – pregătire pentru examen</h1><span id="pc" style="font-size:13px;color:var(--mu)"></span><div class="bar"><i id="pb"></i></div><button class="btn" id="sim">🎲 Simulare 10 întrebări</button></header>
+<div class="wrap"><nav id="nav"></nav><main><select class="sel" id="sel"></select><div id="m"></div></main></div>
+<script>
+const T=[
+{t:"Bazele legislației SSM în RM",p:[
+["Ierarhia actelor","Constituția (art. 43: dreptul la muncă și protecția muncii, săptămâna de max. 40 ore; art. 24: viața și integritatea; art. 37: mediu sănătos) → Codul muncii nr. 154/2003 (Titlul IX – SSM) → Legea nr. 186/2008 → HG nr. 95/2009."],
+["Lege vs hotărâre","Legea e adoptată de Parlament. Hotărârea Guvernului organizează executarea legii. Legea 186/2008 este organică, în vigoare din 1 ianuarie 2009; transpune Directiva-cadru UE 89/391/CEE."],
+["HG nr. 95/2009","Aprobă 2 regulamente: (1) organizarea activităților de protecție și prevenire; (2) regulamentul-cadru al comitetului SSM."],
+["Alte legi","140/2001 Inspecția Muncii · 1129/2000 sindicate · 976/2000 patronate · 756/1999 asigurări accidente și boli profesionale · 10/2009 supraveghere de stat a sănătății publice · 411/1995 ocrotirea sănătății. HG 1361/2005 – cercetarea accidentelor."],
+["Noțiuni de bază","Risc = probabilitate + gravitate (caracter permanent). Pericol = sursa unei posibile leziuni (limitat în timp și spațiu). Prevenire = măsuri luate sau planificate în toate etapele. Lucrător include stagiarii și ucenicii."],
+["Domeniu (art. 2–3)","Se aplică în sectorul public și privat, inclusiv voluntarilor, deținuților care muncesc, șomerilor în pregătire profesională. Excepții parțiale: armata, poliția, protecția civilă."]],
+q:[["Cine adoptă legea și cine hotărârea de executare?",["Guvernul / Parlamentul","Parlamentul / Guvernul","Ambele Guvernul","Inspectoratul / Parlamentul"],1],["Ce reprezintă „riscul profesional”?",["Sursa unei leziuni","Combinația dintre probabilitate și gravitate","Doar accidentul produs","O boală profesională"],1],["Durata maximă a săptămânii de muncă (Constituția, art. 43)?",["36 ore","40 ore","42 ore","48 ore"],1]]},
+{t:"Organizarea SSM la organizație",p:[
+["4 modalități (HG 95, pct. 3)","1) angajatorul își asumă atribuțiile lucrătorului desemnat; 2) lucrători desemnați; 3) serviciu intern de protecție și prevenire; 4) servicii externe (pe contract)."],
+["Asumarea de către angajator","Condiții cumulative: activitatea nu e în anexa 1; fără pericole de accidentare; angajatorul lucrează efectiv și regulat în unitate; pregătire nivelul II."],
+["Serviciu intern obligatoriu","Pentru activitățile din anexa 1 (industria extractivă, energie, construcții, industria prelucrătoare, transporturi, radiații ionizante, agenți toxici, substanțe periculoase, agenți biologici). E compartiment distinct, direct subordonat angajatorului."],
+["Nivelurile de pregătire","Nivel I: liceu + curs min. 8 ore (reprezentanți ai lucrătorilor). Nivel II: studii superioare sau medii tehnice + curs min. 40 ore (lucrători desemnați, serviciu intern/extern). Cursurile le fac serviciile externe."],
+["Răspunderea","Apelul la un serviciu extern NU exonerează angajatorul de răspundere (art. 9 alin. 2)."],
+["Comitetul SSM","Paritar (egal angajator–lucrători), la inițiativa oricărei părți. Președinte: angajatorul; secretar: lucrătorul desemnat/serviciul intern. Mandat 2 ani. Ședință min. trimestrial; convocare scrisă cu 5 zile înainte; cvorum ½+1; decizii cu ≥ 2/3 din cei prezenți; proces-verbal. Angajatorul prezintă anual raport scris."],
+["Reprezentanți în comitet","5–50 lucrători: câte 1 · 51–100: 2 · 101–500: 3 · 501–1000: 4 · 1001–2000: 5 · 2001–3000: 6 · 3001–4000: 7 · peste 4000: 8."]],
+q:[["Cine răspunde dacă firma contractează un serviciu extern?",["Serviciul extern","Angajatorul rămâne răspunzător","Inspecția Muncii","Comitetul"],1],["Cvorumul comitetului SSM este:",["Jumătate","Jumătate plus unu","Două treimi","Toți membrii"],1],["Cursul pentru nivelul II durează cel puțin:",["8 ore","24 ore","40 ore","60 ore"],2]]},
+{t:"Supravegherea și controlul respectării SSM",p:[
+["Cine controlează (art. 23¹)","Autorități competente pe domenii: ANSA (alimente/sanitar-veterinar), APCSP (comerț, servicii), ANSP (sănătate), Inspectoratul pentru Protecția Mediului, ANTA (transport auto), Autoritatea Aeronautică, Agenția Navală, ANRE (energetică), ANRCETI (comunicații). Agenția pentru Supraveghere Tehnică – toate celelalte domenii."],
+["Procedura","Pe baza delegației de control. Durată max. 3 zile lucrătoare (inopinat: +3 prin decizie motivată). Se încheie cu proces-verbal de control (Legea 131/2012)."],
+["Drepturile inspectorului","Acces liber la orice oră, fără informare prealabilă; cere documente și declarații; cere lichidarea abaterilor; în pericol iminent dispune sistarea (parțială/totală) și sigilarea. Suspendarea licenței: inspectorul se adresează instanței în 3 zile lucrătoare, altfel suspendarea se anulează."],
+["Obligațiile angajatorului","Acces liber, prezentarea documentelor, realizarea prescripțiilor. Prescripțiile pot fi contestate. Inspectorul păstrează confidențialitatea sursei reclamației."],
+["Tipuri de control","Planificat · inopinat · tematic (domenii cu risc ridicat) · documentar · la fața locului."],
+["Documente verificate","Evaluări de risc, plan anual, fișe de instruire, evidența EIP, registre, autorizații și certificate, decizii de desemnare, instrucțiuni."],
+["Atenție","Prezentările din curs spun „Inspecția Muncii”; în Legea 186 actualizată controlul e exercitat de autoritățile competente pe domenii. Verifică formularea cerută de profesor."]],
+q:[["Cât durează controlul (regula generală)?",["1 zi","3 zile lucrătoare","10 zile","30 de zile"],1],["Controlul care vizează depozitarea substanțelor periculoase este:",["Planificat","Documentar","Tematic","Inopinat"],2]]},
+{t:"Instruirea în domeniul SSM",p:[
+["Fazele","La angajare: (a) introductiv-generală, (b) la locul de muncă; apoi (c) periodică. Fiecare fază ≥ 1 oră; în timpul programului, pe cheltuiala unității, contează ca timp de muncă."],
+["Introductiv-generală","Pentru solicitanți, stagiari, ucenici. O face angajatorul (cu atribuții asumate), lucrătorul desemnat, serviciul intern sau extern. Se încheie cu verificarea cunoștințelor și propunere de angajare/neangajare."],
+["La locul de muncă","O face conducătorul locului de muncă. Demonstrații practice, EIP, evacuare, prim ajutor. Muncește independent doar după verificare și consemnare în fișă."],
+["Periodică","Interval max. 6 luni (funcționari administrativi: 12 luni). Suplimentar: absență > 30 zile calendaristice, încălcare instrucțiuni, revenire după accident, echipament/tehnologie nouă, schimbare post, lucrări speciale."],
+["Seria 6 · 12 · 36 · 60","6 luni muncitori · 12 luni funcționari administrativi · 36 luni conducători ai locurilor de muncă, specialiști, reprezentanți · 60 luni lucrători desemnați."],
+["Documente","Fișa personală (păstrată de conducătorul locului de muncă, semnată de instruit și instructor). Fișa colectivă pentru lucrătorii altor unități. Instrucțiunile se înregistrează în registru și se dau muncitorilor; se reexaminează la acte noi, tehnologie schimbată, avarii/accidente."]],
+q:[["Un muncitor revine după 35 zile de absență. Ce instruire primește?",["Introductiv-generală","Periodică, de către conducătorul locului de muncă","Niciuna","Doar la 6 luni"],1],["Intervalul maxim al instruirii periodice pentru muncitori:",["3 luni","6 luni","12 luni","36 luni"],1],["Lucrătorii desemnați se instruiesc la cel puțin:",["12 luni","36 luni","60 luni","6 luni"],2]]},
+{t:"Caracteristica riscurilor la locul de muncă",p:[
+["Definiții","Risc = probabilitate × gravitate a unei leziuni. Pericol = sursă a leziunii. Pericol grav și imediat = situație reală căreia îi lipsește doar prilejul declanșator."],
+["Cele 4 surse de risc","Executantul, sarcina de muncă, mijloacele de producție, mediul de muncă (HG 95, pct. 71)."],
+["Zone cu risc grav și specific","Zone cu consecințe grave și ireversibile (invaliditate, deces). Accesul – doar lucrătorilor instruiți (art. 10 alin. 4 lit. e); se ține evidență (fișă); măsurile sunt prioritate în plan."],
+["Grupuri sensibile","Gravide, lehuze, femei care alăptează, persoane sub 18 ani, persoane cu capacități funcționale limitate (art. 22)."],
+["Pericol grav și imediat – măsuri","Oprirea echipamentului, evacuarea, anunțarea serviciilor specializate, anunțarea superiorilor, eliminarea cauzelor. Lucrătorul care părăsește postul nu e dezavantajat; are dreptul să refuze lucrul în pericol."]],
+q:[["Care NU e una dintre cele 4 surse de risc?",["Executantul","Sarcina de muncă","Salariul","Mediul de muncă"],2],["Cine poate constata starea de pericol grav și imediat?",["Doar inspectorul","Orice lucrător din unitate","Doar angajatorul","Doar comitetul"],1]]},
+{t:"Clasificarea factorilor nocivi după proveniență",p:[
+["După proveniență","1) din mediul de muncă (aer poluat, praf, zgomot, temperaturi extreme, vreme nefavorabilă); 2) din echipamente (mașini, unelte, instalații defecte sau necorespunzătoare)."],
+["După natură","Fizici (zgomot, vibrații, căldură, radiații, iluminat insuficient) · chimici (vapori, gaze toxice, corozive) · biologici (virusuri, bacterii, mucegaiuri) · ergonomici/psihosociali (poziție incomodă, mișcări repetitive, efort, stres)."],
+["Un factor, două criterii","Vibrația unei mașini: fizic după natură, din echipament după proveniență."],
+["Mediu de lucru (art. 1)","Totalitatea condițiilor fizice, chimice, biologice și psihosociale în care lucrează lucrătorul."]],
+q:[["Vibrația excesivă a unui utilaj defect este, după proveniență:",["Din mediul de muncă","Din echipament","Biologică","Psihosocială"],1],["Mucegaiul este un factor:",["Fizic","Chimic","Biologic","Ergonomic"],2]]},
+{t:"Traumatismele de producere",p:[
+["Definiții","Accident de muncă = eveniment legat de muncă, cu vătămare, incapacitate sau deces. Traumatism = leziunea rezultată (ex. fractură). Boală profesională = afecțiune cauzată de factori nocivi ai muncii."],
+["Clasificare","După efect: incapacitate temporară, grav, mortal. După număr: individual sau colectiv (≥ 2 persoane, același timp, loc, cauză)."],
+["După accident","Previi o nouă victimă, ceri ajutor medical, acorzi prim ajutor în siguranță, anunți conducătorul; angajatorul comunică imediat autoritățile. Nu modifici starea de fapt la accident grav, mortal sau colectiv (excepție: risc de noi accidente)."],
+["Cercetarea (HG 1361/2005)","Incapacitate temporară: comisie de min. 3 persoane numită în scris în max. 24 ore. Grave și mortale: inspectorii de muncă. Se stabilesc cauzele, proces-verbal, măsuri."],
+["Evidență și raportare","Se ține evidența accidentelor cu incapacitate > 3 zile (art. 13 lit. c)."],
+["Art. 18 – indemnizație unică","Reducerea capacității: min. un salariu anual al accidentatului. Deces: min. 10 salarii medii anuale. Vină mixtă: se reduce proporțional. Plătește unitatea vinovată."],
+["Răspundere (art. 23)","Materială, disciplinară, administrativă, penală."]],
+q:[["Accident colectiv înseamnă:",["Cel puțin 2 persoane afectate","Cel puțin 5 persoane","Orice accident în echipă","Accident mortal"],0],["Cine cercetează accidentele grave și mortale?",["Comisia unității","Inspectorii de muncă","Comitetul SSM","Sindicatul"],1]]},
+{t:"Evaluarea riscurilor la locul de muncă",p:[
+["Obligația","Angajatorul trebuie să dețină evaluarea riscurilor (art. 13 lit. a), inclusiv pentru grupuri sensibile. Se consemnează în fișa de evaluare; se poate folosi orice metodă însușită de evaluatori."],
+["4 pași","1) Identifică pericolele și persoanele expuse; 2) Estimează riscul; 3) Decide măsurile, responsabilul și termenul; 4) Verifică aplicarea și reevaluează."],
+["Calcul în curs","R = P × G, fiecare de la 1 la 5. Exemplu: 3×4 = 12; 4×5 = 20."],
+["Grila de curs","1–4 neglijabil · 5–9 supraveghere · 10–12 măsuri pe termen mediu · 15–16 acțiuni necesare (măcar organizatorice) · 20–25 acțiune imediată, oprirea lucrului."],
+["Principiile prevenirii (art. 10)","Evită riscurile · evaluează ce nu poate fi evitat · combate la sursă · adaptează munca la om · progres tehnic · înlocuiește periculosul · politică coerentă · protecția colectivă înaintea celei individuale · instrucțiuni adecvate."],
+["Plan anual","Rezultă din evaluare: măsuri tehnice, igienico-sanitare, organizatorice, resurse, termene. Revizuit la riscuri noi. Se elaborează cu consultarea lucrătorilor/comitetului."]],
+q:[["P = 4 și G = 5. Care este riscul și ce faci?",["9 – supraveghezi","12 – măsuri pe termen mediu","20 – acțiune imediată","25 – nimic"],2],["Ce are prioritate?",["Protecția individuală","Protecția colectivă","Amenzile","Nimic anume"],1]]},
+{t:"Ergonomia și igiena locului de muncă",p:[
+["Ideea","Ergonomia adaptează munca la om (art. 10 alin. 3 lit. d): locul de muncă, echipamentele, metodele de lucru, atenuarea muncii monotone și normate."],
+["Factori ergonomici","Poziție incomodă, mișcări repetitive, efort la ridicarea sarcinilor, suprasolicitare, stres. Pentru manipularea manuală a maselor există limite speciale pentru femei și minori."],
+["Igiena","Crearea și menținerea condițiilor igienice pentru viață și muncă (art. 10 lit. k) și propagarea odihnei active (lit. l). Examenul medical la angajare și periodic e pe cheltuiala angajatorului."],
+["De completat","Aceste teme nu sunt detaliate în materialele încărcate. Adaugă din Classroom: parametri de microclimat, poziția la ecran, pauzele, normele de ridicare."]],
+q:[["Cine suportă costul examenului medical?",["Lucrătorul","Angajatorul","Sindicatul","Statul"],1]]},
+{t:"Sanitația de producere",p:[
+["Cadru","Condiții igienice (art. 10 lit. k), examen medical la angajare și periodic (art. 13 lit. l, m; art. 21), instruire igienică pentru anumite categorii (Hotărârea Medicului-șef sanitar nr. 9/2007), supravegherea sănătății publice (Legea 10/2009)."],
+["Autorități","ANSP și Ministerul Sănătății – igiena muncii și prevenirea bolilor profesionale."],
+["De completat","Detalii (vestiare, grupuri sanitare, apă potabilă, curățenie, deratizare, echipament sanitar) nu apar în materialele încărcate. Completează din Classroom."]],
+q:[["Cine are atribuții în igiena muncii și prevenirea bolilor profesionale?",["ANSP și Ministerul Sănătății","Doar sindicatele","Doar patronatele","Doar Parlamentul"],0]]},
+{t:"Iluminarea de producție",p:[
+["Ideea","Iluminatul insuficient este factor fizic nociv; se evaluează în fișele de risc și se corectează prin măsuri tehnice (alegerea corpurilor de iluminat, adaptarea locului de muncă)."],
+["Legătura cu legea","Angajatorul adaptează locul de muncă și mediul de muncă (art. 10). Locurile de muncă respectă cerințele minime de securitate și sănătate (HG 353/2010)."],
+["De completat","Tipurile de iluminat (natural, artificial, combinat, de avarie), normele și unitățile de măsură nu sunt în materialele încărcate. Adaugă din Classroom."]],
+q:[["Iluminatul insuficient face parte din factorii:",["Chimici","Fizici","Biologici","Juridici"],1]]},
+{t:"Bazele securității antiincendiare",p:[
+["Triunghiul focului","Combustibil + oxigen + căldură. Eliminarea unei laturi stinge focul."],
+["Prevenire","Întreținerea aparatelor, evitarea suprasarcinii electrice, îndepărtarea combustibililor, căi de evacuare libere."],
+["Obligația angajatorului (art. 12)","Măsuri pentru prim ajutor, stingerea incendiilor, evacuare; desemnează și instruiește lucrătorii responsabili; asigură legătura cu pompierii, urgența medicală. Planul de evacuare e afișat la loc vizibil."],
+["Clase și stingătoare","A (lemn, hârtie) – apă sau pulbere ABC. B (lichide inflamabile) – spumă, pulbere sau CO₂. Echipamente sub tensiune – CO₂ sau agent autorizat. NICIODATĂ apă pe instalații sub tensiune sau pe ulei încins."]],
+q:[["Pe un echipament electric sub tensiune se folosește:",["Apă","CO₂ sau agent autorizat","Spumă cu apă","Orice stingător"],1],["Care nu face parte din triunghiul focului?",["Combustibil","Oxigen","Căldură","Apă"],3]]},
+{t:"Acțiunile în caz de incendiu",p:[
+["Evacuare","Avertizezi persoanele, activezi alarma, ieși pe scări (fără lift), sunați 112 imediat ce ești în siguranță. Spui adresa, etajul, ce arde, cine e în pericol. Mergi la punctul de adunare și nu reintri."],
+["Stingătorul","Doar dacă ești instruit, focul e mic, alarma și apelul au fost făcute și ai ieșire liberă în spate. Verifici eticheta, scoți siguranța, jet la baza focului, apeși maneta și miști lateral. Te retragi la fum dens sau extindere."],
+["Măsuri la pericol grav (HG 95, pct. 81)","Oprire echipament, evacuare, anunțarea serviciilor specializate, anunțarea superiorilor, eliminarea cauzelor."]],
+q:[["Ce NU faci la evacuare?",["Folosești scările","Chemi 112","Folosești liftul","Mergi la punctul de adunare"],2]]},
+{t:"Asigurarea electrosecurității",p:[
+["Contact direct","Atingi un conductor aflat sub tensiune."],
+["Contact indirect","Atingi o carcasă metalică ajunsă accidental sub tensiune printr-un defect de izolație."],
+["Protecții","Izolație, legare de protecție la pământ, dispozitive diferențiale, verificate de personal calificat. Aparatul defect se scoate din uz, accesul se împiedică, remedierea o face personal calificat."],
+["Personal electrotehnic","Se acordă grupă de securitate electrică (regulament, la nivel de proiect în Prezentarea 1)."]],
+q:[["Atingerea unei carcase ajunse sub tensiune prin defect este contact:",["Direct","Indirect","Mixt","Nu e contact"],1]]},
+{t:"Acțiunile în caz de electrocutare",p:[
+["1. Siguranța","Nu atinge victima cât poate fi sub tensiune. Oprești alimentarea doar dintr-un punct sigur. La cabluri căzute sau înaltă tensiune: distanță, 112, aștepți echipele."],
+["2. Reacția","După înlăturarea pericolului verifici reacția. Dacă nu răspunde: 112 pe difuzor, ceri defibrilator, verifici respirația (gâfâielile rare = respirație anormală)."],
+["3. Resuscitarea","Dacă nu respiră normal: compresii în centrul pieptului, 100–120/min, 5–6 cm. Dacă știi: 30 compresii + 2 ventilații; altfel doar compresii. Defibrilator și indicațiile dispecerului."],
+["Dacă respiră","Monitorizezi, eviți mișcările (traumatisme), soliciți evaluare medicală."]],
+q:[["Primul lucru la un coleg în contact cu tensiune:",["Îl tragi de mână","Asiguri siguranța și întrerupi alimentarea fără să te expui","Îi dai apă","Pleci"],1],["Ritmul compresiilor toracice:",["60–80/min","100–120/min","140–160/min","Nu contează"],1]]}
+];
+let cur=0,mode="read",done={};try{done=JSON.parse(localStorage.getItem("ssm_done")||"{}")}catch(e){}
+const $=id=>document.getElementById(id),m=$("m");
+function save(){try{localStorage.setItem("ssm_done",JSON.stringify(done))}catch(e){}}
+function nav(){$("nav").innerHTML=T.map((x,i)=>`<button class="${i==cur?'on':''}" data-i="${i}"><b>${i+1}.</b><span>${x.t}</span><span style="margin-left:auto">${done[i]?'✅':''}</span></button>`).join("");
+$("sel").innerHTML=T.map((x,i)=>`<option value="${i}" ${i==cur?'selected':''}>${i+1}. ${x.t}</option>`).join("");
+const n=Object.keys(done).length;$("pc").textContent=n+"/"+T.length+" teme";$("pb").style.width=100*n/T.length+"%"}
+function show(i,md){cur=i;mode=md||"read";nav();const x=T[i];
+const tabs=`<div class="tabs"><button class="${mode=='read'?'on':''}" data-m="read">📖 Citește</button><button class="${mode=='recall'?'on':''}" data-m="recall">🙈 Recitește (acoperit)</button><button class="${mode=='quiz'?'on':''}" data-m="quiz">✍️ Test</button></div>`;
+let h=`<div class="card"><h2>${i+1}. ${x.t}</h2>${tabs}`;
+if(mode=="quiz")h+=`<div id="qz"></div></div>`;
+else{h+=x.p.map(a=>`<div class="pt ${mode=='recall'?'hide':''}" style="margin-bottom:12px"><b>${a[0]}</b><p>${a[1]}</p></div>`).join("");
+if(mode=="recall")h+=`<div class="note">Explică fiecare titlu cu voce tare, apoi apasă pe text ca să verifici.</div>`;
+h+=`<button class="btn p" data-done="1">${done[i]?'Marcat ca învățat ✅':'Marchează ca învățat'}</button></div>`}
+m.innerHTML=h;if(mode=="quiz")quiz(x.q,$("qz"),()=>{})}
+function quiz(qs,el,cb){let k=0,s=0;(function r(){if(k>=qs.length){el.innerHTML=`<h3>Scor: ${s}/${qs.length}</h3><button class="btn p" id="rt">Reia testul</button>`;$("rt").onclick=()=>{k=0;s=0;r()};cb(s,qs.length);return}
+const q=qs[k];el.innerHTML=`<div class="ex">Întrebarea ${k+1}/${qs.length}</div><h3 style="margin:4px 0">${q[0]}</h3>`+q[1].map((o,j)=>`<button class="opt" data-j="${j}">${o}</button>`).join("")+`<div id="fb"></div>`;
+el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(el.dataset.l==k)return;el.dataset.l=k;const j=+b.dataset.j;if(j==q[2])s++;
+el.querySelectorAll(".opt").forEach((o,n)=>{if(n==q[2])o.classList.add("ok");else if(n==j)o.classList.add("no")});
+$("fb").innerHTML=`<button class="btn p" id="nx" style="margin-top:8px">${k+1<qs.length?'Următoarea →':'Vezi scorul'}</button>`;$("nx").onclick=()=>{k++;r()}})})()}
+$("nav").onclick=e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)};
+$("sel").onchange=e=>show(+e.target.value);
+m.onclick=e=>{const b=e.target.closest("button"),p=e.target.closest(".pt");
+if(b&&b.dataset.m)show(cur,b.dataset.m);else if(b&&b.dataset.done){done[cur]=!done[cur];if(!done[cur])delete done[cur];save();show(cur,mode)}
+else if(p&&p.classList.contains("hide"))p.classList.remove("hide")};
+$("sim").onclick=()=>{const all=T.flatMap(x=>x.q).sort(()=>Math.random()-.5).slice(0,10);nav();m.innerHTML=`<div class="card"><h2>🎲 Simulare</h2><div id="qz"></div></div>`;quiz(all,$("qz"),()=>{})};
+show(0);
+</script></body></html>
